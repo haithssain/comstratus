@@ -105,7 +105,7 @@ export const ui = {
       heading: 'Contactez-nous',
       intro: 'Décrivez-nous votre projet ou vos besoins, nous vous répondrons rapidement.',
       emailLabel: 'Courriel',
-      email: 'hassan.aithssain@gmail.com',
+      email: 'info@comstratus.ca',
       button: 'Nous écrire',
       subjectLabel: 'Sujet',
       subjectOptions: [
@@ -220,7 +220,7 @@ export const ui = {
       heading: 'Contact us',
       intro: 'Tell us about your project or needs and we will get back to you quickly.',
       emailLabel: 'Email',
-      email: 'hassan.aithssain@gmail.com',
+      email: 'info@comstratus.ca',
       button: 'Write to us',
       subjectLabel: 'Subject',
       subjectOptions: [
@@ -335,7 +335,7 @@ export const ui = {
       heading: 'Kontaktieren Sie uns',
       intro: 'Erzählen Sie uns von Ihrem Projekt oder Ihrem Bedarf. Wir melden uns schnell bei Ihnen.',
       emailLabel: 'E-Mail',
-      email: 'hassan.aithssain@gmail.com',
+      email: 'info@comstratus.ca',
       button: 'Schreiben Sie uns',
       subjectLabel: 'Betreff',
       subjectOptions: [
@@ -450,7 +450,7 @@ export const ui = {
       heading: 'تواصلوا معنا',
       intro: 'أخبرونا عن مشروعكم أو احتياجاتكم وسنعاود التواصل معكم قريبًا.',
       emailLabel: 'البريد الإلكتروني',
-      email: 'hassan.aithssain@gmail.com',
+      email: 'info@comstratus.ca',
       button: 'أرسلوا لنا رسالة',
       subjectLabel: 'الموضوع',
       subjectOptions: [

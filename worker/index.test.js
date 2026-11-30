@@ -68,7 +68,7 @@ test('sends the localized contact message using Gmail API', async (context) => {
 
   const { raw } = JSON.parse(gmailRequest.init.body);
   const rawMessage = Buffer.from(raw.replace(/-/g, '+').replace(/_/g, '/'), 'base64').toString('utf8');
-  assert.match(rawMessage, /^To: hassan\.aithssain@gmail\.com$/m);
+  assert.match(rawMessage, /^To: info@comstratus\.ca$/m);
   assert.match(rawMessage, /^Reply-To: camille@example\.ca$/m);
   assert.match(rawMessage, new RegExp(`^Subject: =\\?UTF-8\\?B\\?${Buffer.from('comstratus.ca - Conseil en technologies de l’information').toString('base64')}\\?=$`, 'm'));
 

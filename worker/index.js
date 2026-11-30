@@ -1,4 +1,4 @@
-const recipient = 'hassan.aithssain@gmail.com';
+const recipient = 'info@comstratus.ca';
 
 const subjects = {
   fr: [
