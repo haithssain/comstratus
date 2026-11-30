@@ -1,0 +1,56 @@
+---
+import Base from '../../layouts/Base.astro';
+import { ui, languages, type Lang } from '../../i18n/ui';
+
+export function getStaticPaths() {
+  return (Object.keys(languages) as Lang[]).map((lang) => ({ params: { lang } }));
+}
+
+const lang = Astro.params.lang as Lang;
+const t = ui[lang];
+---
+
+<Base lang={lang} page="tools" title={t.tools.title} description={t.tools.description}>
+  <section class="section">
+    <div class="container">
+      <h1>{t.tools.heading}</h1>
+      <p class="lead">{t.tools.intro}</p>
+      <div class="grid tools-grid" style="margin-top:2rem">
+        {t.tools.items.map((item) => (
+          <article class="card tool-card">
+            <h2>{item.name}</h2>
+            <p>{item.text}</p>
+            <a class="tool-link" href={item.url} target="_blank" rel="noopener noreferrer">
+              {t.tools.visit} <span aria-hidden="true">↗</span>
+            </a>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .tools-grid {
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  }
+  .tool-card {
+    display: flex;
+    min-height: 15rem;
+    flex-direction: column;
+  }
+  .tool-card h2 {
+    font-size: 1.35rem;
+  }
+  .tool-card p {
+    flex: 1;
+  }
+  .tool-link {
+    align-self: flex-start;
+    font-weight: 700;
+    text-decoration: none;
+  }
+  .tool-link:hover {
+    text-decoration: underline;
+  }
+</style>

@@ -13,7 +13,7 @@ export const ui = {
   fr: {
     siteName: 'Comstratus',
     aiBuildNote: 'Conçu entièrement avec des outils d’IA gratuits',
-    nav: { home: 'Accueil', services: 'Services', about: 'À propos', contact: 'Contact' },
+    nav: { home: 'Accueil', services: 'Services', tools: 'Outils', about: 'À propos', contact: 'Contact' },
     langLabel: 'Langue',
     navLabel: 'Navigation principale',
     home: {
@@ -48,6 +48,40 @@ export const ui = {
           text: 'Gestion de projet, formation et accompagnement du changement, et soutien à la mise en œuvre de vos solutions.',
         },
       ],
+    },
+    tools: {
+      title: 'Outils d’IA | Comstratus',
+      description: 'Présentation d’outils d’intelligence artificielle pertinents pour les entreprises.',
+      heading: 'Outils d’IA',
+      intro: 'Une sélection d’assistants et d’environnements d’intelligence artificielle utiles pour améliorer la productivité, le développement et les décisions.',
+      items: [
+        {
+          name: 'GitHub Copilot',
+          text: 'Assistant de programmation intégré aux outils de développement pour accélérer l’écriture, la compréhension et la maintenance du code.',
+          url: 'https://github.com/features/copilot',
+        },
+        {
+          name: 'Claude',
+          text: 'Assistant conversationnel performant pour l’analyse de documents, la rédaction, le raisonnement et les tâches complexes.',
+          url: 'https://claude.ai/',
+        },
+        {
+          name: 'ChatGPT',
+          text: 'Outil polyvalent de conversation, de recherche assistée, de rédaction et d’automatisation pour un large éventail de besoins professionnels.',
+          url: 'https://chatgpt.com/',
+        },
+        {
+          name: 'Google Gemini',
+          text: 'Suite d’assistants de Google pour l’analyse multimodale, la rédaction, la recherche et l’intégration aux applications Workspace.',
+          url: 'https://gemini.google.com/',
+        },
+        {
+          name: 'Cursor',
+          text: 'Éditeur de code augmenté par l’IA conçu pour comprendre les projets, modifier le code et accélérer les tâches de développement.',
+          url: 'https://cursor.com/',
+        },
+      ],
+      visit: 'Découvrir',
     },
     about: {
       title: 'À propos | Comstratus',
@@ -94,7 +128,7 @@ export const ui = {
   en: {
     siteName: 'Comstratus',
     aiBuildNote: 'Built entirely with free AI tools',
-    nav: { home: 'Home', services: 'Services', about: 'About', contact: 'Contact' },
+    nav: { home: 'Home', services: 'Services', tools: 'Tools', about: 'About', contact: 'Contact' },
     langLabel: 'Language',
     navLabel: 'Main navigation',
     home: {
@@ -129,6 +163,40 @@ export const ui = {
           text: 'Project management, training and change management, and support for implementing your solutions.',
         },
       ],
+    },
+    tools: {
+      title: 'AI Tools | Comstratus',
+      description: 'An overview of AI tools relevant to organizations and software teams.',
+      heading: 'AI Tools',
+      intro: 'A selection of AI assistants and environments that can improve productivity, software development and decision-making.',
+      items: [
+        {
+          name: 'GitHub Copilot',
+          text: 'A programming assistant integrated with development tools to speed up code creation, understanding and maintenance.',
+          url: 'https://github.com/features/copilot',
+        },
+        {
+          name: 'Claude',
+          text: 'A capable conversational assistant for document analysis, writing, reasoning and complex work.',
+          url: 'https://claude.ai/',
+        },
+        {
+          name: 'ChatGPT',
+          text: 'A versatile conversational, research, writing and automation tool for a wide range of professional needs.',
+          url: 'https://chatgpt.com/',
+        },
+        {
+          name: 'Google Gemini',
+          text: 'Google’s family of assistants for multimodal analysis, writing, research and integration with Workspace applications.',
+          url: 'https://gemini.google.com/',
+        },
+        {
+          name: 'Cursor',
+          text: 'An AI-enhanced code editor designed to understand projects, edit code and accelerate software development tasks.',
+          url: 'https://cursor.com/',
+        },
+      ],
+      visit: 'Explore',
     },
     about: {
       title: 'About | Comstratus',
@@ -175,7 +243,7 @@ export const ui = {
   ar: {
     siteName: 'Comstratus',
     aiBuildNote: 'أُنشئ هذا الموقع بالكامل باستخدام أدوات ذكاء اصطناعي مجانية',
-    nav: { home: 'الرئيسية', services: 'الخدمات', about: 'من نحن', contact: 'اتصل بنا' },
+    nav: { home: 'الرئيسية', services: 'الخدمات', tools: 'الأدوات', about: 'من نحن', contact: 'اتصل بنا' },
     langLabel: 'اللغة',
     navLabel: 'التنقل الرئيسي',
     home: {
@@ -210,6 +278,40 @@ export const ui = {
           text: 'إدارة المشاريع والتدريب ومواكبة التغيير، ودعم تنفيذ حلولكم.',
         },
       ],
+    },
+    tools: {
+      title: 'أدوات الذكاء الاصطناعي | Comstratus',
+      description: 'نظرة إلى أدوات الذكاء الاصطناعي ذات الصلة بالمؤسسات وفرق البرمجة.',
+      heading: 'أدوات الذكاء الاصطناعي',
+      intro: 'مجموعة من المساعدات وبيئات الذكاء الاصطناعي التي تسهّل الإنتاجية وتطوير البرمجيات واتخاذ القرار.',
+      items: [
+        {
+          name: 'GitHub Copilot',
+          text: 'مساعد برمجي متكامل مع أدوات التطوير لتسريع كتابة الشفرة وفهمها وصيانتها.',
+          url: 'https://github.com/features/copilot',
+        },
+        {
+          name: 'Claude',
+          text: 'مساعد محادثة متقدم لتحليل المستندات والكتابة والاستدلال والمهام المعقدة.',
+          url: 'https://claude.ai/',
+        },
+        {
+          name: 'ChatGPT',
+          text: 'أداة متعددة الاستخدامات للمحادثة والبحث المساند والكتابة والأتمتة.',
+          url: 'https://chatgpt.com/',
+        },
+        {
+          name: 'Google Gemini',
+          text: 'مجموعة مساعدات من Google للتحليل متعدد الوسائط والكتابة والبحث والتكامل مع تطبيقات Workspace.',
+          url: 'https://gemini.google.com/',
+        },
+        {
+          name: 'Cursor',
+          text: 'محرر شيفرة مدعوم بالذكاء الاصطناعي مصمم لفهم المشاريع وتعديل الشفرة وتسريع التطوير.',
+          url: 'https://cursor.com/',
+        },
+      ],
+      visit: 'استكشف',
     },
     about: {
       title: 'من نحن | Comstratus',

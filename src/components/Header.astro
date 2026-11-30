@@ -4,7 +4,7 @@ import { ui, languages, type Lang } from '../i18n/ui';
 
 interface Props {
   lang: Lang;
-  page: 'home' | 'services' | 'about' | 'contact';
+  page: 'home' | 'services' | 'tools' | 'about' | 'contact';
 }
 const { lang, page } = Astro.props;
 const t = ui[lang];
@@ -12,6 +12,7 @@ const t = ui[lang];
 const links = [
   { key: 'home', href: `/${lang}/`, label: t.nav.home },
   { key: 'services', href: `/${lang}/services/`, label: t.nav.services },
+  { key: 'tools', href: `/${lang}/tools/`, label: t.nav.tools },
   { key: 'about', href: `/${lang}/about/`, label: t.nav.about },
   { key: 'contact', href: `/${lang}/contact/`, label: t.nav.contact },
 ];
