@@ -3,6 +3,7 @@
 export const languages = {
   fr: 'Français',
   en: 'English',
+  de: 'Deutsch',
   ar: 'العربية',
 } as const;
 
@@ -239,6 +240,121 @@ export const ui = {
       configurationError: 'The form is temporarily unavailable. Please contact us by email.',
     },
     footer: { rights: 'All rights reserved.' },
+  },
+  de: {
+    siteName: 'Comstratus',
+    aiBuildNote: 'Vollständig mit kostenlosen KI-Tools erstellt',
+    nav: { home: 'Startseite', services: 'Leistungen', tools: 'Tools', about: 'Über uns', contact: 'Kontakt' },
+    langLabel: 'Sprache',
+    navLabel: 'Hauptnavigation',
+    home: {
+      title: 'Comstratus | IT-Beratung und künstliche Intelligenz',
+      description:
+        'Comstratus unterstützt Unternehmen mit IT-Beratung und KI-gestützter digitaler Transformation.',
+      heroTitle: 'Technologie, die Ihr Wachstum fördert',
+      heroText:
+        'Wir unterstützen Unternehmen bei Technologieentscheidungen und ihrer digitalen Transformation und setzen künstliche Intelligenz gezielt zur Leistungssteigerung ein.',
+      ctaPrimary: 'Lassen Sie uns über Ihr Projekt sprechen',
+      ctaSecondary: 'Unsere Leistungen',
+      servicesTitle: 'Was wir tun',
+      ctaTitle: 'Haben Sie ein Projekt im Sinn?',
+      ctaText: 'Sprechen wir darüber. Das erste Gespräch ist unverbindlich.',
+    },
+    services: {
+      title: 'Leistungen | Comstratus',
+      description: 'IT-Beratung, KI und Digitalisierung sowie ergänzende Leistungen.',
+      heading: 'Unsere Leistungen',
+      intro: 'Auf Ihr Unternehmen zugeschnittene Leistungen – von der Analyse bis zur Umsetzung.',
+      items: [
+        {
+          title: 'IT-Beratung',
+          text: 'Bewertung Ihrer IT-Umgebung, Auswahl geeigneter Lösungen, Architektur, Technologie-Roadmap und Unterstützung bei Entscheidungen.',
+        },
+        {
+          title: 'KI und Digitalisierung',
+          text: 'Ermittlung geeigneter Anwendungsfälle für künstliche Intelligenz, Automatisierung von Prozessen und Digitalisierung Ihrer Abläufe.',
+        },
+        {
+          title: 'Ergänzende Leistungen',
+          text: 'Projektmanagement, Schulungen und Veränderungsbegleitung sowie Unterstützung bei der Umsetzung Ihrer Lösungen.',
+        },
+      ],
+    },
+    tools: {
+      title: 'KI-Tools | Comstratus',
+      description: 'Ein Überblick über relevante KI-Tools für Unternehmen und Softwareteams.',
+      heading: 'KI-Tools',
+      intro: 'Eine Auswahl an KI-Assistenten und Entwicklungsumgebungen, die Produktivität, Softwareentwicklung und Entscheidungsfindung unterstützen.',
+      items: [
+        {
+          name: 'GitHub Copilot',
+          text: 'Ein Programmierassistent, der in Entwicklungswerkzeuge integriert ist und das Erstellen, Verstehen und Warten von Code erleichtert.',
+          url: 'https://github.com/features/copilot',
+        },
+        {
+          name: 'Claude',
+          text: 'Ein leistungsfähiger dialogbasierter Assistent für Dokumentenanalyse, Schreiben, Schlussfolgerungen und komplexe Aufgaben.',
+          url: 'https://claude.ai/',
+        },
+        {
+          name: 'ChatGPT',
+          text: 'Ein vielseitiges Tool für Dialog, Recherche, Schreiben und Automatisierung in zahlreichen beruflichen Anwendungsbereichen.',
+          url: 'https://chatgpt.com/',
+        },
+        {
+          name: 'Google Gemini',
+          text: 'Googles KI-Assistenten für multimodale Analysen, Schreiben, Recherche und die Integration mit Workspace-Anwendungen.',
+          url: 'https://gemini.google.com/',
+        },
+        {
+          name: 'Cursor',
+          text: 'Ein KI-gestützter Code-Editor, der Projekte versteht, Code bearbeitet und Entwicklungsaufgaben beschleunigt.',
+          url: 'https://cursor.com/',
+        },
+      ],
+      visit: 'Mehr erfahren',
+    },
+    about: {
+      title: 'Über uns | Comstratus',
+      description: 'Erfahren Sie mehr über Comstratus und unseren Ansatz in der IT-Beratung.',
+      heading: 'Über Comstratus',
+      paragraphs: [
+        'Comstratus ist ein IT-Beratungsunternehmen. Unsere Mission ist es, Unternehmen dabei zu unterstützen, digitale Technologien und künstliche Intelligenz pragmatisch und verantwortungsvoll zu nutzen und dabei potenzielle ethische und operative Risiken des KI-Einsatzes zu mindern.',
+        'Unser Ansatz basiert auf Zuhören, Klarheit und messbaren Ergebnissen. Wir bevorzugen Lösungen, die zu Ihrem Bedarf passen, statt kurzlebigen Technologietrends zu folgen.',
+      ],
+      valuesTitle: 'Unsere Werte',
+      values: [
+        { title: 'Klarheit', text: 'Nachvollziehbare Empfehlungen und fundierte Entscheidungen.' },
+        { title: 'Pragmatismus', text: 'Konkrete Lösungen, die zu Ihrem Umfeld und Budget passen.' },
+        { title: 'Vertrauen', text: 'Eine transparente Zusammenarbeit, die die Vertraulichkeit Ihrer Daten respektiert.' },
+      ],
+    },
+    contact: {
+      title: 'Kontakt | Comstratus',
+      description: 'Kontaktieren Sie Comstratus, um Ihr Projekt zu besprechen.',
+      heading: 'Kontaktieren Sie uns',
+      intro: 'Erzählen Sie uns von Ihrem Projekt oder Ihrem Bedarf. Wir melden uns schnell bei Ihnen.',
+      emailLabel: 'E-Mail',
+      email: 'hassan.aithssain@gmail.com',
+      button: 'Schreiben Sie uns',
+      subjectLabel: 'Betreff',
+      subjectOptions: [
+        'IT-Beratung',
+        'KI und Digitalisierung',
+        'Ergänzende Leistungen',
+      ],
+      firstNameLabel: 'Vorname',
+      lastNameLabel: 'Nachname',
+      companyLabel: 'Unternehmen',
+      projectLabel: 'Erzählen Sie uns von Ihrem Projekt',
+      send: 'Senden',
+      phoneLabel: 'Telefon',
+      sending: 'Wird gesendet…',
+      success: 'Ihre Nachricht wurde gesendet. Vielen Dank für Ihre Kontaktaufnahme.',
+      sendError: 'Ihre Nachricht konnte nicht gesendet werden. Bitte versuchen Sie es später erneut.',
+      configurationError: 'Das Formular ist vorübergehend nicht verfügbar. Bitte kontaktieren Sie uns per E-Mail.',
+    },
+    footer: { rights: 'Alle Rechte vorbehalten.' },
   },
   ar: {
     siteName: 'Comstratus',

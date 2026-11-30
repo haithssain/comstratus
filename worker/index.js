@@ -11,6 +11,11 @@ const subjects = {
     'AI and digitalization',
     'Related services',
   ],
+  de: [
+    'IT-Beratung',
+    'KI und Digitalisierung',
+    'Ergänzende Leistungen',
+  ],
   ar: [
     'استشارات تقنية المعلومات',
     'الذكاء الاصطناعي والتحول الرقمي',
@@ -36,6 +41,15 @@ const labels = {
     phone: 'Phone',
     company: 'Company',
     project: 'Project',
+  },
+  de: {
+    subject: 'Betreff',
+    firstName: 'Vorname',
+    lastName: 'Nachname',
+    email: 'E-Mail',
+    phone: 'Telefon',
+    company: 'Unternehmen',
+    project: 'Projekt',
   },
   ar: {
     subject: 'الموضوع',
