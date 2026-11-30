@@ -25,12 +25,9 @@ const otherLangs = (Object.keys(languages) as Lang[]).filter((l) => l !== lang);
 
 <header class="site-header">
   <div class="container bar">
-    <div class="brand-group">
-      <a class="brand" href={`/${lang}/`} aria-label={t.siteName}>
-        <Wordmark />
-      </a>
-      <span class="ai-build-note">{t.aiBuildNote}</span>
-    </div>
+    <a class="brand" href={`/${lang}/`} aria-label={t.siteName}>
+      <Wordmark />
+    </a>
     <nav aria-label={t.navLabel}>
       <ul>
         {links.map((l) => (
@@ -38,9 +35,11 @@ const otherLangs = (Object.keys(languages) as Lang[]).filter((l) => l !== lang);
         ))}
       </ul>
     </nav>
-    <div class="langs" aria-label={t.langLabel}>
+    <div class="langs" aria-label={t.langLabel} dir="ltr">
       {otherLangs.map((l) => (
-        <a href={`/${l}${pathSuffix}`} hreflang={l} lang={l}>{l.toUpperCase()}</a>
+        <a href={`/${l}${pathSuffix}`} hreflang={l} lang={l} aria-label={languages[l]} title={languages[l]}>
+          {l === 'zh' ? '中文' : l.toUpperCase()}
+        </a>
       ))}
     </div>
   </div>
@@ -63,24 +62,7 @@ const otherLangs = (Object.keys(languages) as Lang[]).filter((l) => l !== lang);
     flex-wrap: wrap;
     padding-block: 0.9rem;
   }
-  .brand-group {
-    display: flex;
-    align-items: center;
-    gap: 0.75rem;
-  }
   .brand { text-decoration: none; }
-  .ai-build-note {
-    border-inline-start: 1px solid var(--border);
-    color: var(--muted);
-    font-size: 0.75rem;
-    line-height: 1.4;
-    max-width: 13rem;
-    padding-inline-start: 0.75rem;
-  }
-  @media (max-width: 520px) {
-    .brand-group { flex-wrap: wrap; }
-    .ai-build-note { max-width: 11rem; }
-  }
   nav ul {
     display: flex;
     gap: 1.5rem;
@@ -106,6 +88,11 @@ const otherLangs = (Object.keys(languages) as Lang[]).filter((l) => l !== lang);
     border-radius: 6px;
     padding: 0.3rem 0.6rem;
     color: var(--text);
+  }
+  .langs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
   }
   .langs a:hover { border-color: var(--primary); color: var(--primary); }
 </style>
