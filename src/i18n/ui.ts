@@ -88,7 +88,7 @@ export const ui = {
       description: 'Découvrez Comstratus et notre approche du conseil en technologies de l’information.',
       heading: 'À propos de Comstratus',
       paragraphs: [
-        'Comstratus est une entreprise de conseil en technologies de l’information. Notre mission : aider les organisations à tirer parti du numérique et de l’intelligence artificielle de façon pragmatique et responsable.',
+        'Comstratus est une entreprise de conseil en technologies de l’information. Notre mission : aider les organisations à tirer parti du numérique et de l’intelligence artificielle de façon pragmatique et responsable, tout en atténuant les risques éthiques et opérationnels potentiels associés à l’utilisation de l’IA.',
         'Notre approche repose sur l’écoute, la clarté et des résultats mesurables. Nous privilégions des solutions adaptées à vos besoins plutôt que des technologies à la mode.',
       ],
       valuesTitle: 'Nos valeurs',
@@ -203,7 +203,7 @@ export const ui = {
       description: 'Learn about Comstratus Inc. and our approach to IT consulting.',
       heading: 'About Comstratus Inc.',
       paragraphs: [
-        'Comstratus is an information technology consulting firm. Our mission is to help organizations make the most of digital technology and artificial intelligence in a pragmatic and responsible way.',
+        'Comstratus is an information technology consulting firm. Our mission is to help organizations make the most of digital technology and artificial intelligence in a pragmatic and responsible way, while mitigating potential ethical and operational risks associated with AI usage.',
         'Our approach is built on listening, clarity and measurable results. We favour solutions that fit your needs over fashionable technology.',
       ],
       valuesTitle: 'Our values',
@@ -318,7 +318,7 @@ export const ui = {
       description: 'تعرّفوا على Comstratus ونهجنا في استشارات تقنية المعلومات.',
       heading: 'عن Comstratus',
       paragraphs: [
-        'Comstratus شركة استشارات في تقنية المعلومات. تتمثل رسالتنا في مساعدة المؤسسات على الاستفادة من التقنيات الرقمية والذكاء الاصطناعي بطريقة عملية ومسؤولة.',
+        'Comstratus شركة استشارات في تقنية المعلومات. تتمثل رسالتنا في مساعدة المؤسسات على الاستفادة من التقنيات الرقمية والذكاء الاصطناعي بطريقة عملية ومسؤولة، مع الحد من المخاطر الأخلاقية والتشغيلية المحتملة المرتبطة باستخدام الذكاء الاصطناعي.',
         'يقوم نهجنا على الإصغاء والوضوح وتحقيق نتائج قابلة للقياس. ونفضّل الحلول المناسبة لاحتياجاتكم على التقنيات الرائجة لمجرد رواجها.',
       ],
       valuesTitle: 'قيمنا',
