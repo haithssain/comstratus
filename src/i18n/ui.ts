@@ -92,7 +92,7 @@ export const ui = {
       intro: 'Des projets numériques concrets, dont ce site multilingue réalisé avec des outils d’IA. Cette liste évoluera au fil des nouvelles réalisations.',
       items: [
         {
-          title: 'Site web Comstratus',
+          title: 'Site web Comstratus (Site web actuel)',
           category: 'Site web',
           text: 'Site vitrine multilingue développé avec Astro et des outils d’IA pour présenter les services de Comstratus et une sélection d’outils d’intelligence artificielle.',
         },
@@ -221,7 +221,7 @@ export const ui = {
       intro: 'Practical digital projects, starting with this multilingual website built with AI tools. This portfolio will grow as new projects are completed.',
       items: [
         {
-          title: 'Comstratus website',
+          title: 'Comstratus website (Current website)',
           category: 'Website',
           text: 'A multilingual company website built with Astro and AI tools to present Comstratus services and a selection of artificial intelligence tools.',
         },
@@ -350,7 +350,7 @@ export const ui = {
       intro: 'Praxisnahe digitale Projekte, beginnend mit dieser mehrsprachigen Website, die mit KI-Tools entwickelt wurde. Das Portfolio wächst mit neuen Projekten.',
       items: [
         {
-          title: 'Comstratus-Website',
+          title: 'Comstratus-Website (Aktuelle Website)',
           category: 'Website',
           text: 'Eine mehrsprachige Unternehmenswebsite, entwickelt mit Astro und KI-Tools, um die Leistungen von Comstratus und ausgewählte KI-Tools vorzustellen.',
         },
@@ -479,7 +479,7 @@ export const ui = {
       intro: 'مشاريع رقمية عملية، بدءًا من هذا الموقع متعدد اللغات المنجز باستخدام أدوات الذكاء الاصطناعي. ستتوسع هذه القائمة مع إنجاز مشاريع جديدة.',
       items: [
         {
-          title: 'موقع Comstratus',
+          title: 'موقع Comstratus (الموقع الإلكتروني الحالي)',
           category: 'موقع إلكتروني',
           text: 'موقع مؤسسي متعدد اللغات، طُوّر باستخدام Astro وأدوات الذكاء الاصطناعي للتعريف بخدمات Comstratus ومجموعة مختارة من أدوات الذكاء الاصطناعي.',
         },
@@ -606,7 +606,7 @@ export const ui = {
       intro: '展示切实可用的数字化项目，从这个借助 AI 工具打造的多语言网站开始。随着新项目完成，我们会持续更新此页面。',
       items: [
         {
-          title: 'Comstratus 网站',
+          title: 'Comstratus 网站（当前网站）',
           category: '网站',
           text: '使用 Astro 和 AI 辅助工具开发的多语言企业网站，用于介绍 Comstratus 的服务及精选 AI 工具。',
         },
