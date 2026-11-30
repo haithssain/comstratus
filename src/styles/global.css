@@ -69,6 +69,7 @@ a { color: var(--primary); }
   padding: 1.5rem;
 }
 .card p { color: var(--muted); margin: 0; }
+.card p.project-category { color: var(--primary); font-size: 0.85rem; font-weight: 700; margin-bottom: 0.5rem; }
 
 .prose { max-width: 46rem; }
 .prose p { font-size: 1.05rem; }

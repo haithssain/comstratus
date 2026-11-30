@@ -3,6 +3,7 @@
 export const languages = {
   fr: 'Français',
   en: 'English',
+  zh: '中文',
   de: 'Deutsch',
   ar: 'العربية',
 } as const;
@@ -14,7 +15,7 @@ export const ui = {
   fr: {
     siteName: 'Comstratus',
     aiBuildNote: 'Conçu entièrement avec des outils d’IA gratuits',
-    nav: { home: 'Accueil', services: 'Services', tools: 'Outils', about: 'À propos', contact: 'Contact' },
+    nav: { home: 'Accueil', services: 'Services', tools: 'Outils', projects: 'Projets', about: 'À propos', contact: 'Contact' },
     langLabel: 'Langue',
     navLabel: 'Navigation principale',
     home: {
@@ -84,6 +85,20 @@ export const ui = {
       ],
       visit: 'Découvrir',
     },
+    projects: {
+      title: 'Projets | Comstratus',
+      description: 'Découvrez les projets numériques de Comstratus, réalisés avec l’aide d’outils d’intelligence artificielle.',
+      heading: 'Nos projets',
+      intro: 'Des projets numériques concrets, dont ce site multilingue réalisé avec des outils d’IA. Cette liste évoluera au fil des nouvelles réalisations.',
+      items: [
+        {
+          title: 'Site web Comstratus',
+          category: 'Site web',
+          text: 'Site vitrine multilingue développé avec Astro et des outils d’IA pour présenter les services de Comstratus et une sélection d’outils d’intelligence artificielle.',
+        },
+      ],
+      viewAll: 'Voir les projets',
+    },
     about: {
       title: 'À propos | Comstratus',
       description: 'Découvrez Comstratus et notre approche du conseil en technologies de l’information.',
@@ -129,7 +144,7 @@ export const ui = {
   en: {
     siteName: 'Comstratus',
     aiBuildNote: 'Built entirely with free AI tools',
-    nav: { home: 'Home', services: 'Services', tools: 'Tools', about: 'About', contact: 'Contact' },
+    nav: { home: 'Home', services: 'Services', tools: 'Tools', projects: 'Projects', about: 'About', contact: 'Contact' },
     langLabel: 'Language',
     navLabel: 'Main navigation',
     home: {
@@ -199,6 +214,20 @@ export const ui = {
       ],
       visit: 'Explore',
     },
+    projects: {
+      title: 'Projects | Comstratus',
+      description: 'Explore Comstratus digital projects built with the help of AI tools.',
+      heading: 'Our projects',
+      intro: 'Practical digital projects, starting with this multilingual website built with AI tools. This portfolio will grow as new projects are completed.',
+      items: [
+        {
+          title: 'Comstratus website',
+          category: 'Website',
+          text: 'A multilingual company website built with Astro and AI tools to present Comstratus services and a selection of artificial intelligence tools.',
+        },
+      ],
+      viewAll: 'View projects',
+    },
     about: {
       title: 'About | Comstratus',
       description: 'Learn about Comstratus Inc. and our approach to IT consulting.',
@@ -244,7 +273,7 @@ export const ui = {
   de: {
     siteName: 'Comstratus',
     aiBuildNote: 'Vollständig mit kostenlosen KI-Tools erstellt',
-    nav: { home: 'Startseite', services: 'Leistungen', tools: 'Tools', about: 'Über uns', contact: 'Kontakt' },
+    nav: { home: 'Startseite', services: 'Leistungen', tools: 'Tools', projects: 'Projekte', about: 'Über uns', contact: 'Kontakt' },
     langLabel: 'Sprache',
     navLabel: 'Hauptnavigation',
     home: {
@@ -314,6 +343,20 @@ export const ui = {
       ],
       visit: 'Mehr erfahren',
     },
+    projects: {
+      title: 'Projekte | Comstratus',
+      description: 'Entdecken Sie digitale Projekte von Comstratus, die mit Unterstützung von KI-Tools entwickelt wurden.',
+      heading: 'Unsere Projekte',
+      intro: 'Praxisnahe digitale Projekte, beginnend mit dieser mehrsprachigen Website, die mit KI-Tools entwickelt wurde. Das Portfolio wächst mit neuen Projekten.',
+      items: [
+        {
+          title: 'Comstratus-Website',
+          category: 'Website',
+          text: 'Eine mehrsprachige Unternehmenswebsite, entwickelt mit Astro und KI-Tools, um die Leistungen von Comstratus und ausgewählte KI-Tools vorzustellen.',
+        },
+      ],
+      viewAll: 'Projekte ansehen',
+    },
     about: {
       title: 'Über uns | Comstratus',
       description: 'Erfahren Sie mehr über Comstratus und unseren Ansatz in der IT-Beratung.',
@@ -359,7 +402,7 @@ export const ui = {
   ar: {
     siteName: 'Comstratus',
     aiBuildNote: 'أُنشئ هذا الموقع بالكامل باستخدام أدوات ذكاء اصطناعي مجانية',
-    nav: { home: 'الرئيسية', services: 'الخدمات', tools: 'الأدوات', about: 'من نحن', contact: 'اتصل بنا' },
+    nav: { home: 'الرئيسية', services: 'الخدمات', tools: 'الأدوات', projects: 'المشاريع', about: 'من نحن', contact: 'اتصل بنا' },
     langLabel: 'اللغة',
     navLabel: 'التنقل الرئيسي',
     home: {
@@ -429,6 +472,20 @@ export const ui = {
       ],
       visit: 'استكشف',
     },
+    projects: {
+      title: 'المشاريع | Comstratus',
+      description: 'اكتشفوا مشاريع Comstratus الرقمية المنجزة بمساعدة أدوات الذكاء الاصطناعي.',
+      heading: 'مشاريعنا',
+      intro: 'مشاريع رقمية عملية، بدءًا من هذا الموقع متعدد اللغات المنجز باستخدام أدوات الذكاء الاصطناعي. ستتوسع هذه القائمة مع إنجاز مشاريع جديدة.',
+      items: [
+        {
+          title: 'موقع Comstratus',
+          category: 'موقع إلكتروني',
+          text: 'موقع مؤسسي متعدد اللغات، طُوّر باستخدام Astro وأدوات الذكاء الاصطناعي للتعريف بخدمات Comstratus ومجموعة مختارة من أدوات الذكاء الاصطناعي.',
+        },
+      ],
+      viewAll: 'عرض المشاريع',
+    },
     about: {
       title: 'من نحن | Comstratus',
       description: 'تعرّفوا على Comstratus ونهجنا في استشارات تقنية المعلومات.',
@@ -470,5 +527,132 @@ export const ui = {
       configurationError: 'النموذج غير متاح مؤقتًا. يُرجى التواصل معنا عبر البريد الإلكتروني.',
     },
     footer: { rights: 'جميع الحقوق محفوظة.' },
+  },
+  zh: {
+    siteName: 'Comstratus',
+    aiBuildNote: '完全使用免费的 AI 工具构建',
+    nav: { home: '首页', services: '服务', tools: 'AI 工具', projects: '项目', about: '关于我们', contact: '联系我们' },
+    langLabel: '语言',
+    navLabel: '主导航',
+    home: {
+      title: 'Comstratus | IT 咨询与人工智能',
+      description: 'Comstratus 通过 IT 咨询和人工智能助力数字化转型，支持组织发展。',
+      heroTitle: '以科技助力业务增长',
+      heroText: '我们协助组织制定技术方案并推进数字化转型，将人工智能作为提升绩效的实用工具。',
+      ctaPrimary: '洽谈您的项目',
+      ctaSecondary: '查看我们的服务',
+      servicesTitle: '我们的服务',
+      ctaTitle: '您有项目计划吗？',
+      ctaText: '欢迎与我们交流，首次沟通无需承诺。',
+    },
+    services: {
+      title: '服务 | Comstratus',
+      description: '提供 IT 咨询、人工智能与数字化服务，以及相关支持。',
+      heading: '我们的服务',
+      intro: '根据您的组织实际情况量身提供服务，从分析到实施全程支持。',
+      items: [
+        {
+          title: 'IT 咨询',
+          text: '评估 IT 环境、选择解决方案、规划架构与技术路线图，并为决策提供支持。',
+        },
+        {
+          title: '人工智能与数字化',
+          text: '识别人工智能应用场景、自动化业务流程，并推动运营数字化。',
+        },
+        {
+          title: '配套服务',
+          text: '提供项目管理、培训与变革管理，以及解决方案实施支持。',
+        },
+      ],
+    },
+    tools: {
+      title: 'AI 工具 | Comstratus',
+      description: '介绍适用于企业与软件团队的人工智能工具。',
+      heading: 'AI 工具',
+      intro: '精选人工智能助手与开发环境，帮助提升效率、加快软件开发并辅助决策。',
+      items: [
+        {
+          name: 'GitHub Copilot',
+          text: '集成于开发工具中的编程助手，可加快代码编写、理解与维护。',
+          url: 'https://github.com/features/copilot',
+        },
+        {
+          name: 'Claude',
+          text: '多功能对话助手，适用于文档分析、写作、推理和复杂任务。',
+          url: 'https://claude.ai/',
+        },
+        {
+          name: 'ChatGPT',
+          text: '灵活的对话、辅助研究、写作和自动化工具，适用于多种专业场景。',
+          url: 'https://chatgpt.com/',
+        },
+        {
+          name: 'Google Gemini',
+          text: 'Google 的 AI 助手系列，支持多模态分析、写作、研究以及与 Workspace 应用集成。',
+          url: 'https://gemini.google.com/',
+        },
+        {
+          name: 'Cursor',
+          text: 'AI 增强型代码编辑器，可理解项目、修改代码并加快开发工作。',
+          url: 'https://cursor.com/',
+        },
+      ],
+      visit: '了解更多',
+    },
+    projects: {
+      title: '项目 | Comstratus',
+      description: '了解 Comstratus 借助 AI 工具打造的数字化项目。',
+      heading: '我们的项目',
+      intro: '展示切实可用的数字化项目，从这个借助 AI 工具打造的多语言网站开始。随着新项目完成，我们会持续更新此页面。',
+      items: [
+        {
+          title: 'Comstratus 网站',
+          category: '网站',
+          text: '使用 Astro 和 AI 辅助工具开发的多语言企业网站，用于介绍 Comstratus 的服务及精选 AI 工具。',
+        },
+      ],
+      viewAll: '查看项目',
+    },
+    about: {
+      title: '关于我们 | Comstratus',
+      description: '了解 Comstratus 以及我们对 IT 咨询的务实方法。',
+      heading: '关于 Comstratus',
+      paragraphs: [
+        'Comstratus 是一家 IT 咨询公司。我们的使命是帮助组织以务实、负责任的方式利用数字技术和人工智能，并降低 AI 应用可能带来的伦理与运营风险。',
+        '我们的工作方式注重倾听、清晰沟通和可衡量的成果。我们优先选择符合您需求的解决方案，而非追逐技术潮流。',
+      ],
+      valuesTitle: '我们的价值观',
+      values: [
+        { title: '清晰', text: '提供易于理解的建议，帮助您做出明智决策。' },
+        { title: '务实', text: '提供符合实际环境和预算的解决方案。' },
+        { title: '信任', text: '以透明的合作方式尊重并保护您的数据隐私。' },
+      ],
+    },
+    contact: {
+      title: '联系我们 | Comstratus',
+      description: '联系 Comstratus，与我们讨论您的项目。',
+      heading: '联系我们',
+      intro: '请告诉我们您的项目或需求，我们会尽快回复。',
+      emailLabel: '电子邮箱',
+      email: 'info@comstratus.ca',
+      button: '给我们写信',
+      subjectLabel: '主题',
+      subjectOptions: [
+        'IT 咨询',
+        '人工智能与数字化',
+        '配套服务',
+      ],
+      firstNameLabel: '名字',
+      lastNameLabel: '姓氏',
+      companyLabel: '公司',
+      projectLabel: '请介绍您的项目',
+      send: '发送',
+      phoneLabel: '电话',
+      sending: '正在发送…',
+      success: '您的消息已发送，感谢您的联系。',
+      sendError: '无法发送您的消息，请稍后重试。',
+      configurationError: '表单暂时无法使用，请通过电子邮件联系我们。',
+    },
+    footer: { rights: '版权所有。' },
   },
 } as const;

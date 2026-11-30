@@ -16,6 +16,11 @@ const subjects = {
     'KI und Digitalisierung',
     'Ergänzende Leistungen',
   ],
+  zh: [
+    'IT 咨询',
+    '人工智能与数字化',
+    '配套服务',
+  ],
   ar: [
     'استشارات تقنية المعلومات',
     'الذكاء الاصطناعي والتحول الرقمي',
@@ -50,6 +55,15 @@ const labels = {
     phone: 'Telefon',
     company: 'Unternehmen',
     project: 'Projekt',
+  },
+  zh: {
+    subject: '主题',
+    firstName: '名字',
+    lastName: '姓氏',
+    email: '电子邮箱',
+    phone: '电话',
+    company: '公司',
+    project: '项目',
   },
   ar: {
     subject: 'الموضوع',

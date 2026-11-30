@@ -1,0 +1,29 @@
+---
+import Base from '../../layouts/Base.astro';
+import { ui, languages, type Lang } from '../../i18n/ui';
+
+export function getStaticPaths() {
+  return (Object.keys(languages) as Lang[]).map((lang) => ({ params: { lang } }));
+}
+
+const lang = Astro.params.lang as Lang;
+const t = ui[lang];
+---
+
+<Base lang={lang} page="projects" title={t.projects.title} description={t.projects.description}>
+  <section class="section">
+    <div class="container">
+      <h1>{t.projects.heading}</h1>
+      <p class="lead">{t.projects.intro}</p>
+      <div class="grid" style="margin-top:2rem">
+        {t.projects.items.map((project) => (
+          <article class="card">
+            <p class="project-category">{project.category}</p>
+            <h2>{project.title}</h2>
+            <p>{project.text}</p>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+</Base>

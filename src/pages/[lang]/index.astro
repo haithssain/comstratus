@@ -36,6 +36,25 @@ const t = ui[lang];
     </div>
   </section>
 
+  <section class="section">
+    <div class="container">
+      <h2>{t.projects.heading}</h2>
+      <p class="lead">{t.projects.intro}</p>
+      <div class="grid" style="margin-top:2rem">
+        {t.projects.items.map((project) => (
+          <article class="card">
+            <p class="project-category">{project.category}</p>
+            <h3>{project.title}</h3>
+            <p>{project.text}</p>
+          </article>
+        ))}
+      </div>
+      <div class="actions">
+        <a class="btn secondary" href={`/${lang}/projects/`}>{t.projects.viewAll}</a>
+      </div>
+    </div>
+  </section>
+
   <section class="section cta-band">
     <div class="container">
       <h2>{t.home.ctaTitle}</h2>

@@ -123,3 +123,49 @@ test('sends the German localized contact message using Gmail API', async (contex
   assert.match(decodedBody, /Vorname: Anna/);
   assert.match(decodedBody, /Projekt:\r\nGuten Tag, hier ist mein Projekt\./);
 });
+
+test('sends the Chinese localized contact message using Gmail API', async (context) => {
+  const originalFetch = globalThis.fetch;
+  const calls = [];
+  globalThis.fetch = async (input, init) => {
+    calls.push({ url: String(input), init });
+    if (String(input) === 'https://oauth2.googleapis.com/token') {
+      return Response.json({ access_token: 'test-access-token' });
+    }
+    return Response.json({ id: 'test-message-id' });
+  };
+  context.after(() => {
+    globalThis.fetch = originalFetch;
+  });
+
+  const request = new Request('https://worker.example/', {
+    method: 'POST',
+    headers: {
+      Origin: 'https://www.comstratus.ca',
+      'Content-Type': 'application/json',
+    },
+    body: JSON.stringify({
+      locale: 'zh',
+      subject: 'IT 咨询',
+      firstName: '小明',
+      lastName: '王',
+      email: 'xiaoming@example.cn',
+      phone: '',
+      company: '示例公司',
+      project: '您好，这是我的项目。',
+      website: '',
+    }),
+  });
+
+  const result = await worker.fetch(request, env);
+  assert.equal(result.status, 200);
+
+  const gmailRequest = calls[1];
+  const { raw } = JSON.parse(gmailRequest.init.body);
+  const rawMessage = Buffer.from(raw.replace(/-/g, '+').replace(/_/g, '/'), 'base64').toString('utf8');
+  const encodedBody = rawMessage.split('\r\n\r\n').at(-1).replace(/\s/g, '');
+  const decodedBody = Buffer.from(encodedBody, 'base64').toString('utf8');
+  assert.match(decodedBody, /主题: IT 咨询/);
+  assert.match(decodedBody, /名字: 小明/);
+  assert.match(decodedBody, /项目:\r\n您好，这是我的项目。/);
+});
