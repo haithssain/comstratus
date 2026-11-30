@@ -36,10 +36,13 @@ const otherLangs = (Object.keys(languages) as Lang[]).filter((l) => l !== lang);
       </ul>
     </nav>
     <div class="langs" aria-label={t.langLabel} dir="ltr">
-      {otherLangs.map((l) => (
-        <a href={`/${l}${pathSuffix}`} hreflang={l} lang={l} aria-label={languages[l]} title={languages[l]}>
-          {l === 'zh' ? '中文' : l.toUpperCase()}
-        </a>
+      {otherLangs.map((l, index) => (
+        <>
+          {index > 0 && <span class="lang-separator" aria-hidden="true">|</span>}
+          <a href={`/${l}${pathSuffix}`} hreflang={l} lang={l} aria-label={languages[l]} title={languages[l]}>
+            {l === 'zh' ? '中文' : l.toUpperCase()}
+          </a>
+        </>
       ))}
     </div>
   </div>
@@ -94,5 +97,6 @@ const otherLangs = (Object.keys(languages) as Lang[]).filter((l) => l !== lang);
     flex-wrap: wrap;
     gap: 0.4rem;
   }
+  .lang-separator { color: var(--muted); }
   .langs a:hover { border-color: var(--primary); color: var(--primary); }
 </style>
